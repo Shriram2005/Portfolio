@@ -176,6 +176,26 @@
   - **Custom Commission & Inquiries Pipeline:** Dedicated workflows for custom 3D modeling requests with budget/specification tracking, customer support ticketing, and newsletter distribution.
 - **Live Demo Link:** [https://gtamaharashtramods.in](https://gtamaharashtramods.in)
 
+### CityScope – AI-Powered Community Problem Management App
+- **Type:** Mobile Application (Android / Flutter) / Hackathon Project (NASA Space Apps 2025)
+- **Tech Stack:** Flutter, Dart, Firebase Authentication, Firebase Realtime Database, Firebase Storage, Firebase Cloud Functions, Google Maps API, GPS, OpenRouter API, GPT-4o mini, TypeScript
+- **Description:** Location-based community problem reporting and management mobile application developed using Flutter, enabling citizens to report local issues such as potholes, garbage, traffic congestion, water supply problems, and public safety concerns by adding descriptions, photographs, and precise locations.
+- **Key Features & Modules:**
+  - **Interactive Maps & Issue Discovery:** Discover nearby issues and visualize them on interactive Google Maps using precise GPS coordinates.
+  - **Community Engagement & Ranking:** Upvote problems, suggest solutions through comments, track resolution status, and highlight important issues via a community-based ranking system.
+  - **AI-Powered Assistant:** Context-aware assistant powered by GPT-4o mini via OpenRouter API offering solutions, reporting guidance, and recommendations on approaching relevant authorities.
+  - **Firebase Backend Services:** Handles authentication, real-time data synchronization (Realtime Database), image storage (Firebase Storage), and backend logic (Cloud Functions in TypeScript).
+
+### Attendix – Employee Attendance & Leave Management System
+- **Type:** Full-Stack Mobile Application (Native Android + Backend)
+- **Tech Stack:** Kotlin, XML, Material Design, MVVM Architecture, Dagger Hilt, Retrofit, OkHttp, Kotlin Coroutines, Jetpack DataStore, Node.js, Express.js, PostgreSQL, JWT, REST APIs
+- **Description:** Full-stack employee attendance and leave management system featuring a native Android application developed using Kotlin and a Node.js backend with PostgreSQL, providing separate role-based dashboards for employees and administrators to streamline workforce management.
+- **Key Features & Modules:**
+  - **Employee Portal:** Mark daily check-in and check-out, track working hours in real time, view attendance history and statistics, apply for leaves, check leave balances, and track approval status.
+  - **Admin Portal:** Manage employee records, monitor organizational attendance, approve or reject leave requests, and access workforce reports.
+  - **Security & Anti-Fraud:** IP-based attendance restrictions to prevent unauthorized remote attendance, optional facial recognition verification, JWT authentication, and comprehensive audit logging.
+  - **Automation & Engineering:** Automated leave balance calculations, configurable working hours, email notifications, and native MVVM Android architecture (Dagger Hilt, Retrofit, OkHttp, Kotlin Coroutines, Jetpack DataStore) backed by Node.js, Express.js, and PostgreSQL REST APIs.
+
 ### Barcode Product Scanner
 - **Type:** Android App / Solo Project
 - **Tech Stack:** Kotlin, Android SDK, Barcode Scanning, Camera API, Local Storage

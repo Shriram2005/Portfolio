@@ -90,6 +90,32 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: 'CityScope',
+    kind: 'Android',
+    tag: 'NASA Space Apps 2025 · AI Civic App',
+    stack: ['Flutter', 'Dart', 'Firebase Auth', 'Firebase RTDB', 'Firebase Storage', 'Cloud Functions', 'Google Maps API', 'GPS', 'OpenRouter API', 'GPT-4o mini', 'TypeScript'],
+    desc: 'Location-based community problem reporting and management mobile app built with Flutter, enabling citizens to report local civic issues, visualize nearby problems on Google Maps, and track resolution.',
+    points: [
+      'Geo-tagged issue reporting (potholes, garbage, traffic, water supply, public safety) with photos & GPS',
+      'Interactive Google Maps discovery, community upvoting, solution comments, and resolution status tracking',
+      'Community-based ranking system paired with an AI assistant (GPT-4o mini via OpenRouter) for context-aware solutions & authority guidance',
+      'Firebase Auth, Realtime Database, Storage, and TypeScript Cloud Functions for real-time sync & backend services',
+    ],
+  },
+  {
+    name: 'Attendix',
+    kind: 'Android',
+    tag: 'Full-Stack · Workforce Management',
+    stack: ['Kotlin', 'XML', 'Material Design', 'MVVM', 'Dagger Hilt', 'Retrofit', 'OkHttp', 'Coroutines', 'DataStore', 'Node.js', 'Express.js', 'PostgreSQL', 'JWT', 'REST APIs'],
+    desc: 'Full-stack employee attendance and leave management system with a native Kotlin Android app and Node.js + PostgreSQL backend featuring role-based dashboards for employees and admins.',
+    points: [
+      'Daily check-in/out with real-time working hours tracking, attendance history, and automated leave balance & approval workflows',
+      'Admin dashboard for employee records, organizational attendance monitoring, leave approvals, and workforce reports',
+      'IP-based attendance restrictions, optional facial recognition verification, JWT auth, and comprehensive audit logging',
+      'Native Android client (MVVM, Dagger Hilt, Retrofit, Coroutines, DataStore) paired with Express.js & PostgreSQL REST APIs',
+    ],
+  },
+  {
     name: 'Steller Sprangs',
     kind: 'Web',
     tag: 'Client · Digital PR & CRM',

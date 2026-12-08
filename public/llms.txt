@@ -178,6 +178,26 @@
   - **Multi-Tier RBAC:** Dual-key admin verification, Apache `.htaccess` HTTPS enforcement, Gzip, security headers.
 - **Live Demo Link:** [https://gta-maharashtra-mods.vercel.app](https://gta-maharashtra-mods.vercel.app)
 
+### CityScope – AI-Powered Community Problem Management App
+- **Type:** Mobile Application (Android / Flutter) / Hackathon Project (NASA Space Apps 2025)
+- **Tech Stack:** Flutter, Dart, Firebase Authentication, Firebase Realtime Database, Firebase Storage, Firebase Cloud Functions, Google Maps API, GPS, OpenRouter API, GPT-4o mini, TypeScript
+- **Description:** Location-based community problem reporting and management mobile application enabling citizens to report local issues (potholes, garbage, traffic congestion, water supply problems, public safety concerns) with descriptions, photos, and precise GPS locations to promote civic engagement and efficient resolution.
+- **Key Features & Modules:**
+  - **Issue Reporting & Discovery:** Geo-tagged problem reporting with photos and interactive Google Maps visualization for discovering nearby issues.
+  - **Community Collaboration & Ranking:** Upvoting, solution suggestions via comments, resolution status tracking, and a community-based ranking system highlighting important issues.
+  - **AI-Powered Assistant:** Context-aware assistant powered by GPT-4o mini via OpenRouter API providing solutions, reporting guidance, and recommendations on approaching relevant authorities.
+  - **Real-Time Firebase Backend:** Firebase Authentication, Realtime Database for live sync, Firebase Storage for images, and TypeScript Cloud Functions for backend services.
+
+### Attendix – Employee Attendance & Leave Management System
+- **Type:** Full-Stack Mobile Application (Native Android + Backend)
+- **Tech Stack:** Kotlin, XML, Material Design, MVVM Architecture, Dagger Hilt, Retrofit, OkHttp, Kotlin Coroutines, Jetpack DataStore, Node.js, Express.js, PostgreSQL, JWT, REST APIs
+- **Description:** Full-stack employee attendance and leave management system featuring a native Android application developed using Kotlin and a Node.js backend with PostgreSQL, providing separate role-based dashboards for employees and administrators.
+- **Key Features & Modules:**
+  - **Employee Dashboard:** Daily check-in/check-out, real-time working hours tracking, attendance history and statistics, leave applications, leave balance checks, and approval status tracking.
+  - **Admin Dashboard:** Employee record management, organizational attendance monitoring, leave request approvals/rejections, and workforce reports.
+  - **Security & Anti-Fraud:** IP-based attendance restrictions to prevent unauthorized remote attendance, optional facial recognition verification, JWT authentication, and comprehensive audit logging.
+  - **Automation & Architecture:** Automated leave balance calculations, configurable working hours, email notifications, and clean MVVM Android architecture with Dagger Hilt, Retrofit, OkHttp, Coroutines, and Jetpack DataStore.
+
 ### Barcode Product Scanner
 - **Type:** Android App / Solo Project
 - **Tech Stack:** Kotlin, Android SDK, Barcode Scanning, Camera API, Local Storage
